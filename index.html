@@ -1,71 +1,88 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Paydue — Subscription Tracker</title><meta name="description" content="Paydue keeps every subscription in one place and reminds you before each renewal and free-trial end."><meta name="color-scheme" content="light dark">
-<style>
-:root{--tide:#007A87;--tide-2:#3FBFCC;--ink:#0E1A1C;--muted:#5B6B6E;--line:#DCE6E7;--paper:#FBFDFD;--amber:#F2A33A}
-@media (prefers-color-scheme:dark){:root{--ink:#E9F2F3;--muted:#94A6A9;--line:#20302F;--paper:#0A1213;--tide:#3FBFCC}}
-*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,"SF Pro Text","Hiragino Sans","PingFang SC","Apple SD Gothic Neo",system-ui,sans-serif}
-a{color:var(--tide);text-underline-offset:3px}a:focus-visible{outline:2px solid var(--tide);outline-offset:3px;border-radius:4px}
-.wrap{max-width:760px;margin:0 auto;padding:0 24px}
-header{display:grid;grid-template-columns:minmax(0,1.618fr) minmax(0,1fr);align-items:center;gap:32px;min-height:78vh;padding:48px 0}
-h1{font-size:clamp(40px,8vw,72px);line-height:1.02;letter-spacing:-.035em;margin:0 0 20px;font-weight:700}
-.lede{font-size:20px;color:var(--muted);max-width:28em;margin:0}
-.ring{width:100%;max-width:300px;justify-self:end;overflow:visible}
-.arc{fill:none;stroke:var(--tide);stroke-width:22.2px;stroke-linecap:round;stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw 1.6s cubic-bezier(.77,0,.175,1) .2s forwards}
-.day{fill:var(--line);opacity:0;animation:pop .5s cubic-bezier(.34,1.45,.64,1) forwards;animation-delay:calc(1.4s + var(--i)*45ms)}
-.due{fill:var(--amber);transform-box:fill-box;transform-origin:center;transform:scale(0);animation:pop .7s cubic-bezier(.34,1.45,.64,1) 1.65s forwards}
-@keyframes draw{to{stroke-dashoffset:0}}@keyframes pop{to{opacity:1;transform:scale(1)}}
-@media (prefers-reduced-motion:reduce){.arc,.day,.due{animation:none;stroke-dashoffset:0;opacity:1;transform:none}}
-nav{display:flex;gap:22px;flex-wrap:wrap;padding:22px 0;border-bottom:1px solid var(--line);font-size:15px}
-nav b{margin-right:auto;font-size:17px;letter-spacing:-.01em}
-section{padding:56px 0;border-bottom:1px solid var(--line)}
-h2{font-size:30px;letter-spacing:-.02em;margin:0 0 20px}
-h3{font-size:18px;margin:28px 0 6px}
-p,li{color:var(--ink)}.muted{color:var(--muted)}
-dl{margin:0}dt{font-weight:600;margin-top:22px}dd{margin:4px 0 0;color:var(--muted)}
-.langs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px;margin-top:28px}
-.langs div{border-left:2px solid var(--line);padding-left:16px}
-footer{padding:40px 0 64px;font-size:14px;color:var(--muted)}
-@media (max-width:640px){header{grid-template-columns:1fr;min-height:auto;padding:24px 0 40px}.ring{justify-self:start;max-width:180px;order:-1}.lede{font-size:18px}}
-</style></head><body><div class="wrap"><nav aria-label="Sections"><b>Paydue</b><a href="#support">Help</a><a href="#privacy">Privacy</a><a href="#terms">Terms</a></nav><header><div><h1>Know what's due before it's charged.</h1>
-<p class="lede">Paydue keeps every subscription on one ring and reminds you before each renewal and free-trial end. Everything stays on your iPhone.</p></div><svg class="ring" viewBox="0 0 320 320" aria-hidden="true">
-<path class="arc" d="M 160.0 66.1 A 93.9 93.9 0 1 1 96.5 229.3" style="--len:365"/>
-<circle cx="83.5" cy="214.6" r="4.6" class="day" style="--i:0"/><circle cx="73.9" cy="197.5" r="4.6" class="day" style="--i:1"/><circle cx="67.9" cy="178.7" r="4.6" class="day" style="--i:2"/><circle cx="66.1" cy="159.2" r="4.6" class="day" style="--i:3"/><circle cx="68.3" cy="139.7" r="4.6" class="day" style="--i:4"/><circle cx="74.5" cy="121.1" r="4.6" class="day" style="--i:5"/><circle cx="84.5" cy="104.1" r="4.6" class="day" style="--i:6"/><circle cx="97.7" cy="89.7" r="4.6" class="day" style="--i:7"/><circle cx="113.7" cy="78.2" r="4.6" class="day" style="--i:8"/><circle cx="131.7" cy="70.4" r="4.6" class="day" style="--i:9"/><circle class="due" cx="96.5" cy="229.3" r="35.9"/></svg></header><section>
-<h2 id="support">Help</h2>
-<dl>
-<dt>How do I add subscriptions quickly?</dt><dd>Tap +, then tap several services (or long-press one) and choose “Add at once”. Prices are filled in from the App Store in your region; check them and save. You can also import a screenshot of Settings › your name › Subscriptions, or of a receipt.</dd>
-<dt>I'm not getting reminders.</dt><dd>Open Settings › Notifications › Paydue and allow notifications. In Paydue › Settings, choose the time and how many days before each charge you want to be reminded.</dd>
-<dt>How do I show the countdown in the Dynamic Island?</dt><dd>With Pro, open a subscription and tap Dynamic Island, or turn on automatic countdowns in Paydue › Settings. Charges within the next 36 hours appear automatically.</dd>
-<dt>How do I add widgets?</dt><dd>Touch and hold the Home Screen, tap Edit › Add Widget, and search for Paydue. Lock Screen widgets are added from the Lock Screen's Customize screen.</dd>
-<dt>How do I cancel a subscription I track?</dt><dd>Open it in Paydue and tap Manage. App Store subscriptions open Apple's subscription page; for others Paydue opens the service's account page when known. Then tap “I cancelled it” so Paydue stops reminding you.</dd>
-<dt>Moving to a new iPhone</dt><dd>Paydue › Settings › Back up to Files saves a backup (Pro). On the new phone, use Restore from backup.</dd>
-<dt>Restore a purchase</dt><dd>Paydue › Settings › Restore purchases. Earlier lifetime purchases of this app unlock Pro automatically.</dd>
-<dt>Contact</dt><dd>Email <a href="mailto:support@zjp73.com">support@zjp73.com</a>. We usually reply within one business day.</dd>
-</dl>
-</section><section>
-<h2 id="privacy">Privacy policy</h2>
-<p class="muted">Last updated: November 10, 2026</p>
-<p>Paydue is built so your subscription list never leaves your iPhone.</p>
-<dl>
-<dt>What we collect</dt><dd>Nothing. Paydue has no account, no analytics, no advertising and no tracking. We do not receive the subscriptions, prices, notes or photos you enter.</dd>
-<dt>Where your data lives</dt><dd>In the app's storage on your device (shared with Paydue's widgets on the same device). If you make a backup, it is saved where you choose, for example iCloud Drive in Files, under your control.</dd>
-<dt>Screenshots and photos</dt><dd>Screenshots you import are read on your iPhone with Apple's on-device text recognition. They are not uploaded or stored by Paydue. A photo you pick as a custom icon is stored only on your device.</dd>
-<dt>Network requests</dt><dd>Paydue downloads public currency exchange rates from open.er-api.com at most once a day. The request contains no information about you or your subscriptions. Purchases are handled by Apple through the App Store.</dd>
-<dt>Notifications</dt><dd>Reminders are scheduled locally on your iPhone. No push server is involved.</dd>
-<dt>Children</dt><dd>Paydue is not directed at children and collects no personal information from anyone.</dd>
-<dt>Deleting your data</dt><dd>Delete a subscription in the app, or delete the app to remove everything.</dd>
-<dt>Contact</dt><dd><a href="mailto:support@zjp73.com">support@zjp73.com</a></dd>
-</dl>
-<div class="langs">
-<div><h3>日本語</h3><p class="muted">Paydue は個人データを一切収集しません。アカウント・広告・トラッキングはありません。サブスクの情報や読み込んだスクリーンショットは iPhone の中だけで処理・保存されます。通信は公開の為替レート取得（open.er-api.com）のみで、あなたに関する情報は含みません。</p></div>
-<div><h3>简体中文</h3><p class="muted">Paydue 不收集任何个人数据，没有账号、广告或追踪。你记录的订阅和导入的截图只在 iPhone 本机处理和保存。唯一的联网是获取公开汇率（open.er-api.com），不包含任何关于你的信息。</p></div>
-<div><h3>한국어</h3><p class="muted">Paydue는 개인 데이터를 수집하지 않습니다. 계정, 광고, 추적이 없습니다. 구독 정보와 가져온 스크린샷은 iPhone 안에서만 처리되고 저장됩니다. 네트워크는 공개 환율(open.er-api.com) 조회에만 사용되며 사용자 정보는 포함되지 않습니다.</p></div>
-<div><h3>Deutsch</h3><p class="muted">Paydue erhebt keine personenbezogenen Daten. Kein Konto, keine Werbung, kein Tracking. Deine Abos und importierte Screenshots werden nur auf deinem iPhone verarbeitet und gespeichert. Abgerufen werden nur öffentliche Wechselkurse (open.er-api.com), ohne Angaben zu dir.</p></div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Paydue: Subscription Tracker – Bill &amp; payment reminders</title>
+<meta name="description" content="Paydue keeps your subscriptions, free trials, rent and bills in one place, and tells you three days before money leaves.">
+<link rel="canonical" href="https://zhao73.github.io/houhuiyao-support/">
+<link rel="alternate" hreflang="en" href="https://zhao73.github.io/houhuiyao-support/">
+<link rel="alternate" hreflang="ja" href="https://zhao73.github.io/houhuiyao-support/ja/">
+<link rel="alternate" hreflang="ko" href="https://zhao73.github.io/houhuiyao-support/ko/">
+<link rel="alternate" hreflang="zh-Hans" href="https://zhao73.github.io/houhuiyao-support/zh-hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://zhao73.github.io/houhuiyao-support/zh-hant/">
+<link rel="alternate" hreflang="de" href="https://zhao73.github.io/houhuiyao-support/de/">
+<link rel="alternate" hreflang="fr" href="https://zhao73.github.io/houhuiyao-support/fr/">
+<link rel="alternate" hreflang="es" href="https://zhao73.github.io/houhuiyao-support/es/">
+<link rel="alternate" hreflang="es-419" href="https://zhao73.github.io/houhuiyao-support/es-419/">
+<link rel="alternate" hreflang="it" href="https://zhao73.github.io/houhuiyao-support/it/">
+<link rel="alternate" hreflang="nl" href="https://zhao73.github.io/houhuiyao-support/nl/">
+<link rel="alternate" hreflang="sv" href="https://zhao73.github.io/houhuiyao-support/sv/">
+<link rel="alternate" hreflang="da" href="https://zhao73.github.io/houhuiyao-support/da/">
+<link rel="alternate" hreflang="nb" href="https://zhao73.github.io/houhuiyao-support/nb/">
+<link rel="alternate" hreflang="x-default" href="https://zhao73.github.io/houhuiyao-support/">
+<meta name="apple-itunes-app" content="app-id=6809646463">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Paydue: Subscription Tracker – Bill &amp; payment reminders">
+<meta property="og:description" content="Paydue keeps your subscriptions, free trials, rent and bills in one place, and tells you three days before money leaves.">
+<meta property="og:url" content="https://zhao73.github.io/houhuiyao-support/">
+<meta property="og:image" content="https://zhao73.github.io/houhuiyao-support/media/og/en.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="media/hill-tall.webp" media="(max-aspect-ratio: 4/5)">
+<link rel="preload" as="image" href="media/hill.webp" media="not all and (max-aspect-ratio: 4/5)">
+<meta name="theme-color" content="#78a4c8">
+<link rel="icon" href="media/icon-64.png" sizes="64x64">
+<link rel="apple-touch-icon" href="media/icon-180.png">
+<link rel="stylesheet" href="style.css?6b2dd157">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Paydue", "operatingSystem": "iOS", "applicationCategory": "FinanceApplication", "inLanguage": "en", "description": "Paydue keeps your subscriptions, free trials, rent and bills in one place, and tells you three days before money leaves.", "url": "https://zhao73.github.io/houhuiyao-support/", "installUrl": "https://apps.apple.com/app/id6809646463", "image": "https://zhao73.github.io/houhuiyao-support/media/icon-180.png", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I write down a payment?", "acceptedAnswer": {"@type": "Answer", "text": "Tap Add a payment and say it in one line, like: Gym 45 a month from Jan 5. A screenshot, a receipt or a mail works too. Share it, then choose Paydue."}}, {"@type": "Question", "name": "Can it find all my subscriptions at once?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Save a statement from your bank as PDF, CSV or Excel, three months or more if you can, and share the file with Paydue. It lists everything that repeats. The file is read on your iPhone and not kept."}}, {"@type": "Question", "name": "I get no reminders.", "acceptedAnswer": {"@type": "Answer", "text": "In iPhone Settings, open Notifications, then Paydue, and allow them. The days and the time of day are in Paydue under Settings."}}, {"@type": "Question", "name": "How do payments write themselves down?", "acceptedAnswer": {"@type": "Answer", "text": "In Settings, open Faster ways to add. You set it up once in the Shortcuts app, and Paydue shows you every step. This is part of Pro."}}, {"@type": "Question", "name": "How do I cancel a subscription?", "acceptedAnswer": {"@type": "Answer", "text": "Open the payment and tap Page to cancel. You cancel with the company itself, Paydue only keeps the list. Then tap I cancelled it, and the reminders stop."}}, {"@type": "Question", "name": "How do I move to a new iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "On the old one, open Settings, then Import and export, and save the backup to Files. On the new one, open that backup in the same place. It is free."}}, {"@type": "Question", "name": "I paid for Pro, but it is locked.", "acceptedAnswer": {"@type": "Answer", "text": "Open Settings and tap Restore purchases with the Apple Account you paid with. Lifetime purchases from earlier versions of this app count as well."}}, {"@type": "Question", "name": "How do I cancel Pro?", "acceptedAnswer": {"@type": "Answer", "text": "In iPhone Settings, tap your name, then Subscriptions, then Paydue. Everything you wrote down stays."}}, {"@type": "Question", "name": "Something is wrong or missing.", "acceptedAnswer": {"@type": "Answer", "text": "Write to support@zjp73.com. You usually get an answer within one business day."}}]}]</script>
+</head>
+<body>
+<nav aria-label="Paydue">
+<a class="mark" href=""><img src="media/icon-180.png" alt="" width="38" height="38">Paydue</a>
+<a href="#help">Help</a>
+<details class="langs"><summary>English</summary><ul><li><a href="" lang="en" hreflang="en" aria-current=page>English</a></li><li><a href="ja/" lang="ja" hreflang="ja">日本語</a></li><li><a href="ko/" lang="ko" hreflang="ko">한국어</a></li><li><a href="zh-hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="zh-hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li><li><a href="de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="es/" lang="es" hreflang="es">Español (España)</a></li><li><a href="es-419/" lang="es-419" hreflang="es-419">Español (LATAM)</a></li><li><a href="it/" lang="it" hreflang="it">Italiano</a></li><li><a href="nl/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="sv/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="da/" lang="da" hreflang="da">Dansk</a></li><li><a href="nb/" lang="nb" hreflang="nb">Norsk</a></li></ul></details>
+</nav>
+<main>
+<div class="top" id="top">
+<header class="stage">
+<div class="scene">
+<picture><source media="(max-aspect-ratio: 4/5)" srcset="media/hill-tall.webp"><img class="hill" src="media/hill.webp" alt="" fetchpriority="high"></picture>
+<div class="shadow"></div>
+<button class="duey" type="button" aria-label="Duey"><img src="media/duey.webp" alt=""></button>
+<p class="bubble">Hi, I’m Duey</p>
 </div>
-</section><section>
-<h2 id="terms">Terms</h2>
-<p>Paydue is provided under Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Standard Licensed Application End User License Agreement</a>.</p>
-<p><strong>Paydue Pro.</strong> Pro is available as a yearly subscription (with a 7-day free trial for new subscribers) or as a one-time lifetime purchase. Payment is charged to your Apple ID at confirmation of purchase. The subscription renews automatically unless cancelled at least 24 hours before the end of the current period; your account is charged for renewal within 24 hours before the period ends. Manage or cancel it in your App Store account settings. Prices are shown in the App Store for your region.</p>
-<p class="muted">Service names and icons shown in Paydue belong to their owners and are displayed only to help you recognize your own subscriptions. Paydue is not affiliated with, endorsed by or connected to those services. Amounts and dates in Paydue are what you enter or confirm; always check your provider for the final charge.</p>
+<h1>Know before<br>it charges</h1>
+<div class="slip" aria-hidden="true"><b></b><strong></strong><span><u></u><i></i></span><span><em></em></span></div>
+<div class="ask">
+<form class="line"><label class="sr" for="say">Add a payment</label><input id="say" type="text" placeholder="Gym 45 a month from Jan 5" autocomplete="off" autocapitalize="sentences" spellcheck="false" enterkeyhint="done" maxlength="90"><button aria-label="Write it down">Write it down</button></form>
+<div class="get"><a class="badge" href="https://apps.apple.com/app/id6809646463"><img src="media/badges/en.svg" alt="Download on the App Store" height="54"></a></div>
+<div class="more"><button type="button">Music 10.99</button><button type="button">Car insurance 480 a year</button></div>
+</div>
+</header>
+<div class="lead"><p>Paydue keeps your subscriptions, free trials, rent and bills in one place, and tells you three days before money leaves. Remembering is up to Duey, a little plush purse.</p><a class="badge" href="https://apps.apple.com/app/id6809646463"><img src="media/badges/en.svg" alt="Download on the App Store" height="54"></a></div>
+</div>
+<section class="day" aria-label="Paydue in seven pictures">
+<div class="hold"><div class="strip" tabindex="0" role="group" aria-label="Paydue in seven pictures"><img src="pics/en/2.webp" srcset="pics/en/2-s.webp 528w, pics/en/2.webp 1056w" sizes="(max-aspect-ratio: 4/5) min(76vw, 420px), max(46.1vh, 240px)" width="1320" height="2868" alt="Every subscription and bill in one purse" loading="lazy" decoding="async"><img src="pics/en/3.webp" srcset="pics/en/3-s.webp 528w, pics/en/3.webp 1056w" sizes="(max-aspect-ratio: 4/5) min(76vw, 420px), max(46.1vh, 240px)" width="1320" height="2868" alt="A reminder three days before every charge" loading="lazy" decoding="async"><img src="pics/en/4.webp" srcset="pics/en/4-s.webp 528w, pics/en/4.webp 1056w" sizes="(max-aspect-ratio: 4/5) min(76vw, 420px), max(46.1vh, 240px)" width="1320" height="2868" alt="Type one line, it&#x27;s written down" loading="lazy" decoding="async"><img src="pics/en/5.webp" srcset="pics/en/5-s.webp 528w, pics/en/5.webp 1056w" sizes="(max-aspect-ratio: 4/5) min(76vw, 420px), max(46.1vh, 240px)" width="1320" height="2868" alt="Every subscription from one statement" loading="lazy" decoding="async"><img src="pics/en/6.webp" srcset="pics/en/6-s.webp 528w, pics/en/6.webp 1056w" sizes="(max-aspect-ratio: 4/5) min(76vw, 420px), max(46.1vh, 240px)" width="1320" height="2868" alt="This month&#x27;s total, and what&#x27;s to come" loading="lazy" decoding="async"><img src="pics/en/7.webp" srcset="pics/en/7-s.webp 528w, pics/en/7.webp 1056w" sizes="(max-aspect-ratio: 4/5) min(76vw, 420px), max(46.1vh, 240px)" width="1320" height="2868" alt="Find what you can stop paying for" loading="lazy" decoding="async"><img src="pics/en/8.webp" srcset="pics/en/8-s.webp 528w, pics/en/8.webp 1056w" sizes="(max-aspect-ratio: 4/5) min(76vw, 420px), max(46.1vh, 240px)" width="1320" height="2868" alt="Every bill on its day" loading="lazy" decoding="async"></div>
+<button class="step" type="button" data-by="-1" aria-label="Pictures to the left"></button><button class="step" type="button" data-by="1" aria-label="Pictures to the right"></button></div>
 </section>
-<footer>© 2026 Zhao Jiapeng · Paydue · <a href="mailto:support@zjp73.com">support@zjp73.com</a></footer></div></body></html>
+<div class="night">
+<section class="bill"><header>Paydue<time></time></header><h2>Written down in seconds</h2><ul><li><span>Type it the way you would say it: <wbr><span class="said">Gym 45 a month from Jan 5</span></span></li><li><span>Or share a screenshot, a receipt or a confirmation email</span></li><li><span>Or open a bank or card statement and find everything that repeats, all at once</span></li><li><span>More than 1,100 companies around the world, with the right icon</span></li></ul><h2>No more surprises</h2><ul><li><span>A reminder three days ahead, or on the days and at the time you choose</span></li><li><span>Free trials are counted down, so you can cancel in time</span></li><li><span>One tap to the cancel page, or to a search for how to cancel</span></li></ul><h2>What a month costs</h2><ul><li><span>What this month takes, and what is still to come</span></li><li><span>A calendar with every payment on its day</span></li><li><span>Twelve months side by side, by category and per day</span></li><li><span>Payments in other currencies, added up in yours</span></li></ul><h2>Yours alone</h2><ul><li><span>No account, no bank login, no ads</span></li><li><span>Screenshots and statements are read on your iPhone</span></li><li><span>Backing up and restoring is free</span></li></ul><h2>Free and Pro</h2><p>Free holds 8 payments, with reminders and statistics. Type them, share a receipt or open a statement. Paydue Pro adds:</p><ul class="pro"><li><span>As many payments as you like</span></li><li><span>Receipts that write themselves down (set up once in the Shortcuts app)</span></li><li><span>Check-ups that find what you could stop paying</span></li><li><span>The total of every card, and a heads-up before a card runs out</span></li><li><span>A limit for your month, counted from payday if you like</span></li><li><span>Shared plans: who still owes you what</span></li><li><span>Every widget, the Dynamic Island countdown, calendar sync, automatic backups, Excel and PDF, Face ID</span></li></ul><p class="offer">Choose the yearly plan with 7 days free, or pay once.</p><a class="badge" href="https://apps.apple.com/app/id6809646463"><img src="media/badges/en.svg" alt="Download on the App Store" height="54" loading="lazy"></a></section>
+<section id="help"><h2>Help</h2><div class="answers"><div><h3>How do I write down a payment?</h3><p>Tap <b>Add a payment</b> and say it in one line, like: Gym 45 a month from Jan 5. A screenshot, a receipt or a mail works too. Share it, then choose Paydue.</p></div><div><h3>Can it find all my subscriptions at once?</h3><p>Yes. Save a statement from your bank as PDF, CSV or Excel, three months or more if you can, and share the file with Paydue. It lists everything that repeats. The file is read on your iPhone and not kept.</p></div><div><h3>I get no reminders.</h3><p>In iPhone Settings, open Notifications, then Paydue, and allow them. The days and the time of day are in Paydue under <b>Settings</b>.</p></div><div><h3>How do payments write themselves down?</h3><p>In <b>Settings</b>, open <b>Faster ways to add</b>. You set it up once in the Shortcuts app, and Paydue shows you every step. This is part of Pro.</p></div><div><h3>How do I cancel a subscription?</h3><p>Open the payment and tap <b>Page to cancel</b>. You cancel with the company itself, Paydue only keeps the list. Then tap <b>I cancelled it</b>, and the reminders stop.</p></div><div><h3>How do I move to a new iPhone?</h3><p>On the old one, open <b>Settings</b>, then <b>Import and export</b>, and save the backup to Files. On the new one, open that backup in the same place. It is free.</p></div><div><h3>I paid for Pro, but it is locked.</h3><p>Open <b>Settings</b> and tap <b>Restore purchases</b> with the Apple Account you paid with. Lifetime purchases from earlier versions of this app count as well.</p></div><div><h3>How do I cancel Pro?</h3><p>In iPhone Settings, tap your name, then Subscriptions, then Paydue. Everything you wrote down stays.</p></div><div><h3>Something is wrong or missing.</h3><p>Write to <a href="mailto:support@zjp73.com">support@zjp73.com</a>. You usually get an answer within one business day.</p></div></div></section>
+</div>
+<section class="end">
+<picture><source media="(max-aspect-ratio: 4/5)" srcset="media/night-tall.webp"><img class="hill" src="media/night.webp" alt="" loading="lazy"></picture>
+<div class="scene"><div class="shadow"></div><div class="duey asleep"><img src="media/asleep.webp" alt="" loading="lazy"></div></div>
+<div class="last"><h2>No account,<br>no bank login</h2><a class="badge" href="https://apps.apple.com/app/id6809646463"><img src="media/badges/en.svg" alt="Download on the App Store" height="54" loading="lazy"></a></div>
+</section>
+</main>
+<footer>
+<ul><li><a href="privacy.html#en">Privacy</a></li><li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms</a></li><li><a href="mailto:support@zjp73.com">support@zjp73.com</a></li></ul>
+<ul><li><a href="" lang="en" hreflang="en" aria-current=page>English</a></li><li><a href="ja/" lang="ja" hreflang="ja">日本語</a></li><li><a href="ko/" lang="ko" hreflang="ko">한국어</a></li><li><a href="zh-hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="zh-hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li><li><a href="de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="es/" lang="es" hreflang="es">Español (España)</a></li><li><a href="es-419/" lang="es-419" hreflang="es-419">Español (LATAM)</a></li><li><a href="it/" lang="it" hreflang="it">Italiano</a></li><li><a href="nl/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="sv/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="da/" lang="da" hreflang="da">Dansk</a></li><li><a href="nb/" lang="nb" hreflang="nb">Norsk</a></li></ul>
+<p>Company names and icons are only there to help you recognize your payments. Paydue is not affiliated with them.</p>
+<p>© 2026 Zhao Jiapeng</p>
+</footer>
+<script type="application/json" id="words">{"root": "", "locale": "en-US", "currency": "USD", "example": "Gym 45 a month from Jan 5", "month": "monthly|(?:a|per|every|each) month|/ ?mo(?:nth)?", "year": "yearly|annual(?:ly)?|(?:a|per|every|each) year|/ ?y(?:ea)?r", "week": "weekly|(?:a|per|every|each) week", "small": "from|on|at|for|since|starting", "every": {"month": "Every month", "year": "Every year", "week": "Weekly"}, "done": "Got it: %@, %@. Next charge %@.", "nudge": "I’ll nudge you %@", "unclear": "I need the name and the price, like “Netflix 15.99”.", "hello": "Feed me your first receipt."}</script>
+<script type="module" src="play.js?6b2dd157"></script>
+</body>
+</html>
