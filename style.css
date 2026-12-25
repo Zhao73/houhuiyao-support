@@ -6,6 +6,8 @@
   --title: "SF Pro Display", var(--text);
 }
 :root:lang(de) { --h1: clamp(32px, 4.9vw, 72px) }
+:root:lang(fr) { --h1: clamp(32px, 4.6vw, 68px) }
+:root:lang(da) { --h1: clamp(30px, 4.3vw, 64px) }
 :lang(ja) { --text: "Hiragino Sans", -apple-system, "Noto Sans JP", sans-serif; --title: var(--text) }
 :lang(ko) { --text: "Apple SD Gothic Neo", -apple-system, "Noto Sans KR", sans-serif; --title: var(--text) }
 :lang(zh-Hans) { --text: "PingFang SC", -apple-system, "Microsoft YaHei", "Noto Sans SC", sans-serif; --title: var(--text) }
@@ -211,7 +213,7 @@ footer li a { display: inline-block; padding: 7px 0; text-underline-offset: 4px 
 }
 /* A phone on its side: title and button on the left, Duey in the middle, the line below */
 @media not all and (max-aspect-ratio: 4/5) { @media (max-height: 540px) {
-  :root, :root:lang(de) { --h1: clamp(26px, 4.9vw, 34px) }
+  :root, :root:lang(de), :root:lang(fr), :root:lang(da) { --h1: clamp(26px, 4.9vw, 34px) }
   .top, .end { --duey: 54svh }
   .stage, .end { height: max(100svh, 340px) }
   nav { padding-top: 8px; padding-bottom: 8px }
